@@ -7,6 +7,10 @@ https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/
 
 missing video can be found on [Youtube](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu)
 
+### AI course by Berkeley (Week 7- Week 9 are about Reinforcement learning)
+https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x
+
+
 ### Deeplearning.net 
 http://deeplearning.net/tutorial/contents.html
 
